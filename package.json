@@ -1,0 +1,21 @@
+{
+  "name": "babonx",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@babylonjs/core": "^7.39.1",
+    "@babylonjs/loaders": "^7.39.1",
+    "@tensorflow/tfjs": "^4.22.0",
+    "onnxruntime-web": "^1.22.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0"
+  }
+}
